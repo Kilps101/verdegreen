@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "app/layout.jsx", "app/page.jsx", "app/dashboard/invoices/error.jsx", "app/dashboard/invoices/page.jsx", "app/dashboard/invoices/[id]/edit/page.jsx", "app/dashboard/invoices/[id]/edit/not-found.jsx", "app/dashboard/(overview)/page.jsx", "app/dashboard/(overview)/loading.jsx"  ],
   "exclude": ["node_modules"]
 }
